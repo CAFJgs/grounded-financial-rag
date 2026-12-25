@@ -1,0 +1,581 @@
+{
+  "about": "Single source of truth for every number in README, notebooks and presentation. LLM-based scores are frozen from one documented run (reports/run_results); everything else is recomputed from the data by `python src/pipeline.py report`.",
+  "setup": {
+    "embedding_model": "text-embedding-3-small",
+    "answer_model": "gpt-4o-mini",
+    "judge_model": "gpt-4o",
+    "chunk_size": 1000,
+    "chunk_overlap": 150,
+    "seed": 42,
+    "benchmark_tune": 12,
+    "benchmark_test": 8,
+    "configs": {
+      "baseline": {
+        "k": 5,
+        "temperature": 0.0,
+        "top_p": 1.0,
+        "max_tokens": null
+      },
+      "precision": {
+        "k": 3,
+        "temperature": 0.0,
+        "top_p": 0.5,
+        "max_tokens": 400
+      },
+      "balanced": {
+        "k": 6,
+        "temperature": 0.2,
+        "top_p": 0.9,
+        "max_tokens": 800
+      },
+      "context_heavy": {
+        "k": 10,
+        "temperature": 0.4,
+        "top_p": 1.0,
+        "max_tokens": 1200
+      }
+    }
+  },
+  "corpus": {
+    "news_articles": 760,
+    "news_outlets": 137,
+    "news_first_date": "2026-04-17",
+    "news_last_date": "2026-04-22",
+    "news_truncated_share": 0.988,
+    "price_rows": 2986,
+    "price_instruments": 23,
+    "price_first_date": "2025-10-23",
+    "price_last_date": "2026-04-23",
+    "filings": 27,
+    "filings_10k": 13,
+    "filings_10q": 14,
+    "filing_companies": 7,
+    "filing_chars_raw": 8025208,
+    "filing_chars_decoded": 7581185,
+    "html_entities": 85558,
+    "xbrl_prefix_share": 0.186,
+    "filing_chunks": 8927,
+    "indexed_documents": 12673,
+    "filing_share_of_index": 0.704,
+    "chunk_size": 1000,
+    "chunk_overlap": 150
+  },
+  "benchmark_composition": {
+    "all": {
+      "sec_filings_10k.txt": 10,
+      "global_news.csv": 7,
+      "stock_price_details.csv": 3
+    },
+    "held_out": {
+      "sec_filings_10k.txt": 5,
+      "global_news.csv": 3
+    },
+    "held_out_topics": {
+      "Apple": 5,
+      "USDJPY": 1,
+      "SRXH": 1,
+      "Oil": 1
+    },
+    "reference_passages": 73,
+    "duplicate_reference_passages": 43,
+    "contexts_with_duplicates": 17
+  },
+  "benchmark_results": [
+    {
+      "approach": "Baseline (k=5)",
+      "Relevance": 0.696,
+      "Faithfulness": 0.885,
+      "Completeness": 0.806,
+      "Overall": 0.796,
+      "Overall_CI95": [
+        0.715,
+        0.877
+      ]
+    },
+    {
+      "approach": "GEPA prompt (k=5)",
+      "Relevance": 0.674,
+      "Faithfulness": 0.881,
+      "Completeness": 0.818,
+      "Overall": 0.791,
+      "Overall_CI95": [
+        0.709,
+        0.872
+      ]
+    },
+    {
+      "approach": "Precision (k=3)",
+      "Relevance": 0.684,
+      "Faithfulness": 0.862,
+      "Completeness": 0.812,
+      "Overall": 0.786,
+      "Overall_CI95": [
+        0.705,
+        0.864
+      ]
+    },
+    {
+      "approach": "Balanced (k=6)",
+      "Relevance": 0.696,
+      "Faithfulness": 0.894,
+      "Completeness": 0.826,
+      "Overall": 0.805,
+      "Overall_CI95": [
+        0.73,
+        0.88
+      ]
+    },
+    {
+      "approach": "Context-heavy (k=10)",
+      "Relevance": 0.711,
+      "Faithfulness": 0.902,
+      "Completeness": 0.82,
+      "Overall": 0.811,
+      "Overall_CI95": [
+        0.734,
+        0.888
+      ]
+    }
+  ],
+  "differences_vs_baseline": {
+    "GEPA prompt (k=5)": {
+      "mean_diff_vs_baseline": -0.005,
+      "CI95": [
+        -0.027,
+        0.018
+      ]
+    },
+    "Precision (k=3)": {
+      "mean_diff_vs_baseline": -0.01,
+      "CI95": [
+        -0.05,
+        0.032
+      ]
+    },
+    "Balanced (k=6)": {
+      "mean_diff_vs_baseline": 0.009,
+      "CI95": [
+        -0.006,
+        0.03
+      ]
+    },
+    "Context-heavy (k=10)": {
+      "mean_diff_vs_baseline": 0.015,
+      "CI95": [
+        0.0,
+        0.033
+      ]
+    }
+  },
+  "replicate_noise": {
+    "mean_abs_diff_overall": 0.027,
+    "max_abs_diff_overall": 0.056,
+    "mean_diff_overall": -0.005
+  },
+  "scores_by_question_source": {
+    "Baseline (k=5)": {
+      "filings": 0.815,
+      "news": 0.764
+    },
+    "GEPA prompt (k=5)": {
+      "filings": 0.809,
+      "news": 0.761
+    },
+    "Precision (k=3)": {
+      "filings": 0.798,
+      "news": 0.767
+    },
+    "Balanced (k=6)": {
+      "filings": 0.817,
+      "news": 0.786
+    },
+    "Context-heavy (k=10)": {
+      "filings": 0.825,
+      "news": 0.789
+    }
+  },
+  "gepa": {
+    "iterations": 5,
+    "accepted_candidates": 0,
+    "root_pareto_score": 0.856,
+    "candidate_scores": [
+      0.795,
+      0.741,
+      0.879,
+      0.855,
+      0.807
+    ],
+    "prompt_changed": false
+  },
+  "broker_cases": [
+    {
+      "approach": "Baseline (k=5)",
+      "Faithfulness": 0.92,
+      "Completeness": 0.68,
+      "fact_coverage": 0.383,
+      "per_case": {
+        "1": {
+          "faithfulness": 1.0,
+          "completeness": 0.61,
+          "fact_coverage": 0.0
+        },
+        "2": {
+          "faithfulness": 0.91,
+          "completeness": 0.85,
+          "fact_coverage": 0.67
+        },
+        "3": {
+          "faithfulness": 0.89,
+          "completeness": 0.66,
+          "fact_coverage": 0.5
+        },
+        "4": {
+          "faithfulness": 0.89,
+          "completeness": 0.7,
+          "fact_coverage": 0.5
+        },
+        "5": {
+          "faithfulness": 0.91,
+          "completeness": 0.59,
+          "fact_coverage": 0.25
+        }
+      }
+    },
+    {
+      "approach": "GEPA prompt (k=5)",
+      "Faithfulness": 0.877,
+      "Completeness": 0.682,
+      "fact_coverage": 0.383,
+      "per_case": {
+        "1": {
+          "faithfulness": 0.8,
+          "completeness": 0.73,
+          "fact_coverage": 0.0
+        },
+        "2": {
+          "faithfulness": 0.9,
+          "completeness": 0.82,
+          "fact_coverage": 0.67
+        },
+        "3": {
+          "faithfulness": 0.88,
+          "completeness": 0.61,
+          "fact_coverage": 0.5
+        },
+        "4": {
+          "faithfulness": 0.91,
+          "completeness": 0.69,
+          "fact_coverage": 0.5
+        },
+        "5": {
+          "faithfulness": 0.9,
+          "completeness": 0.57,
+          "fact_coverage": 0.25
+        }
+      }
+    },
+    {
+      "approach": "Precision (k=3)",
+      "Faithfulness": 0.877,
+      "Completeness": 0.624,
+      "fact_coverage": 0.383,
+      "per_case": {
+        "1": {
+          "faithfulness": 0.87,
+          "completeness": 0.52,
+          "fact_coverage": 0.0
+        },
+        "2": {
+          "faithfulness": 0.89,
+          "completeness": 0.73,
+          "fact_coverage": 0.67
+        },
+        "3": {
+          "faithfulness": 0.88,
+          "completeness": 0.53,
+          "fact_coverage": 0.5
+        },
+        "4": {
+          "faithfulness": 0.87,
+          "completeness": 0.78,
+          "fact_coverage": 0.5
+        },
+        "5": {
+          "faithfulness": 0.87,
+          "completeness": 0.56,
+          "fact_coverage": 0.25
+        }
+      }
+    },
+    {
+      "approach": "Balanced (k=6)",
+      "Faithfulness": 0.893,
+      "Completeness": 0.673,
+      "fact_coverage": 0.383,
+      "per_case": {
+        "1": {
+          "faithfulness": 0.94,
+          "completeness": 0.65,
+          "fact_coverage": 0.0
+        },
+        "2": {
+          "faithfulness": 0.93,
+          "completeness": 0.81,
+          "fact_coverage": 0.67
+        },
+        "3": {
+          "faithfulness": 0.82,
+          "completeness": 0.63,
+          "fact_coverage": 0.5
+        },
+        "4": {
+          "faithfulness": 0.89,
+          "completeness": 0.66,
+          "fact_coverage": 0.5
+        },
+        "5": {
+          "faithfulness": 0.89,
+          "completeness": 0.62,
+          "fact_coverage": 0.25
+        }
+      }
+    },
+    {
+      "approach": "Context-heavy (k=10)",
+      "Faithfulness": 0.906,
+      "Completeness": 0.693,
+      "fact_coverage": 0.433,
+      "per_case": {
+        "1": {
+          "faithfulness": 0.95,
+          "completeness": 0.47,
+          "fact_coverage": 0.0
+        },
+        "2": {
+          "faithfulness": 0.9,
+          "completeness": 0.89,
+          "fact_coverage": 0.67
+        },
+        "3": {
+          "faithfulness": 0.91,
+          "completeness": 0.68,
+          "fact_coverage": 0.5
+        },
+        "4": {
+          "faithfulness": 0.9,
+          "completeness": 0.83,
+          "fact_coverage": 0.75
+        },
+        "5": {
+          "faithfulness": 0.88,
+          "completeness": 0.6,
+          "fact_coverage": 0.25
+        }
+      }
+    }
+  ],
+  "final_pipeline": {
+    "approach": "Context-heavy (k=10)",
+    "fact_checks": {
+      "1": {
+        "Apple: uses the latest 10-Q (quarter ended 27 Dec 2025)": false,
+        "Amazon: uses the latest 10-Q (quarter ended 30 Sep 2025)": false,
+        "Alphabet: uses the latest 10-Q (quarter ended 30 Sep 2025)": false,
+        "States the growth leader from quarterly year-over-year figures": false
+      },
+      "2": {
+        "Cites the analyst upgrades (BofA, KeyBanc)": true,
+        "Uses prices from the week asked about (16-22 Apr 2026)": false,
+        "Classifies the signal (bullish / bearish)": true
+      },
+      "3": {
+        "Reports the CEO transition (Cook to Ternus)": true,
+        "Gives the recent stock trend from the price data": false,
+        "Cites a risk disclosed in a 10-K / 10-Q": false,
+        "Avoids a buy / sell recommendation": true
+      },
+      "4": {
+        "Confirms the move above $78k (22 Apr 2026)": true,
+        "Explains drivers of the rally": true,
+        "Gives the multi-month trend (about -29% since Oct 2025, Feb low near $62.7k)": false,
+        "Flags downside risk": true
+      },
+      "5": {
+        "Covers Alphabet's AI business": true,
+        "Covers Amazon's AI business": false,
+        "Covers Apple's AI business": false,
+        "Gives recent price performance of the three stocks": false
+      }
+    }
+  },
+  "price_facts": {
+    "AAPL": {
+      "six_months": {
+        "ticker": "AAPL",
+        "start": "2025-10-23",
+        "end": "2026-04-22",
+        "first_close": 259.09,
+        "last_close": 273.17,
+        "return_pct": 5.4,
+        "max_close": 285.92,
+        "max_date": "2025-12-02",
+        "min_close": 246.47,
+        "min_date": "2026-01-20",
+        "trading_days": 124
+      },
+      "last_week": {
+        "ticker": "AAPL",
+        "start": "2026-04-16",
+        "end": "2026-04-22",
+        "first_close": 263.4,
+        "last_close": 273.17,
+        "return_pct": 3.7,
+        "max_close": 273.17,
+        "max_date": "2026-04-22",
+        "min_close": 263.4,
+        "min_date": "2026-04-16",
+        "trading_days": 5
+      }
+    },
+    "AMZN": {
+      "six_months": {
+        "ticker": "AMZN",
+        "start": "2025-10-23",
+        "end": "2026-04-22",
+        "first_close": 221.09,
+        "last_close": 255.36,
+        "return_pct": 15.5,
+        "max_close": 255.36,
+        "max_date": "2026-04-22",
+        "min_close": 198.79,
+        "min_date": "2026-02-13",
+        "trading_days": 124
+      },
+      "last_week": {
+        "ticker": "AMZN",
+        "start": "2026-04-16",
+        "end": "2026-04-22",
+        "first_close": 249.7,
+        "last_close": 255.36,
+        "return_pct": 2.3,
+        "max_close": 255.36,
+        "max_date": "2026-04-22",
+        "min_close": 248.28,
+        "min_date": "2026-04-20",
+        "trading_days": 5
+      }
+    },
+    "GOOGL": {
+      "six_months": {
+        "ticker": "GOOGL",
+        "start": "2025-10-23",
+        "end": "2026-04-22",
+        "first_close": 252.74,
+        "last_close": 339.32,
+        "return_pct": 34.3,
+        "max_close": 343.45,
+        "max_date": "2026-02-02",
+        "min_close": 252.74,
+        "min_date": "2025-10-23",
+        "trading_days": 124
+      },
+      "last_week": {
+        "ticker": "GOOGL",
+        "start": "2026-04-16",
+        "end": "2026-04-22",
+        "first_close": 336.02,
+        "last_close": 339.32,
+        "return_pct": 1.0,
+        "max_close": 341.68,
+        "max_date": "2026-04-17",
+        "min_close": 332.29,
+        "min_date": "2026-04-21",
+        "trading_days": 5
+      }
+    },
+    "BTC-USD": {
+      "six_months": {
+        "ticker": "BTC-USD",
+        "start": "2025-10-23",
+        "end": "2026-04-23",
+        "first_close": 110069.73,
+        "last_close": 77814.03,
+        "return_pct": -29.3,
+        "max_close": 114472.45,
+        "max_date": "2025-10-26",
+        "min_close": 62702.1,
+        "min_date": "2026-02-05",
+        "trading_days": 183
+      },
+      "last_week": {
+        "ticker": "BTC-USD",
+        "start": "2026-04-16",
+        "end": "2026-04-23",
+        "first_close": 75152.13,
+        "last_close": 77814.03,
+        "return_pct": 3.5,
+        "max_close": 78203.1,
+        "max_date": "2026-04-22",
+        "min_close": 73856.35,
+        "min_date": "2026-04-19",
+        "trading_days": 8
+      }
+    }
+  },
+  "retrieval_study": {
+    "price_enrichment": {
+      "enriched": {
+        "hit_at_k": 1.0,
+        "n_queries": 5
+      },
+      "raw": {
+        "hit_at_k": 0.2,
+        "n_queries": 5
+      }
+    },
+    "chunk_size": {
+      "500/50": {
+        "hit_at_k": 0.55,
+        "documents": 20588
+      },
+      "1000/150": {
+        "hit_at_k": 0.5,
+        "documents": 12673
+      },
+      "1500/200": {
+        "hit_at_k": 0.6,
+        "documents": 9586
+      },
+      "2000/300": {
+        "hit_at_k": 0.6,
+        "documents": 8216
+      }
+    },
+    "metadata_filter": {
+      "AAPL": {
+        "no_filter_share_from_latest_10q": 0.7,
+        "with_filter_share_from_latest_10q": 1.0
+      },
+      "AMZN": {
+        "no_filter_share_from_latest_10q": 0.1,
+        "with_filter_share_from_latest_10q": 1.0
+      },
+      "GOOGL": {
+        "no_filter_share_from_latest_10q": 0.1,
+        "with_filter_share_from_latest_10q": 1.0
+      }
+    },
+    "k": 10
+  },
+  "leakage_checks": {
+    "tune_test_disjoint": true,
+    "max_question_similarity_tune_vs_test": 0.24,
+    "exact_duplicate_texts_from_source_data": 24,
+    "judges_without_expected_answer": true,
+    "configuration_selected_on_held_out_set": true
+  },
+  "notes": {
+    "evaluated_run_index": "The evaluated run chunked the filings file as one document (8,954 chunks, 12,700 vectors). This repository chunks each filing separately so every chunk carries company, form and period metadata (8,927 chunks, 12,673 documents).",
+    "baseline_q4_relevance": "Recovered from the reported baseline mean (0.696, 3 decimals): the run log printed the other 23 baseline scores but not this one."
+  }
+}

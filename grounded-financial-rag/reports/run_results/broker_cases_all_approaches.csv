@@ -1,0 +1,286 @@
+Approach,Test case,Answer,Sources,Faithfulness,Completeness
+Baseline Prompt,1,"- **Direct answer:** In their latest filings, Apple reported total revenue of $416,161 million and net income of $100,623 million, while Alphabet reported total revenue of $402,836 million and net income of $132,170 million. The fastest year-over-year growth was seen in Alphabet, with a revenue increase from $350,018 million in 2024 to $402,836 million in 2025.
+
+- **Key evidence:**
+  - **Apple Inc. (Q3 2025 Form 10-Q)**:
+    - Total revenue: $416,161 million [Source 3]
+    - Net income: $100,623 million [Source 1]
+  - **Alphabet Inc. (2025 Form 10-K)**:
+    - Total revenue: $402,836 million [Source 5]
+    - Net income: $132,170 million [Source 5]
+    - Revenue growth from 2024 ($350,018 million) to 2025 ($402,836 million) [Source 5]
+
+- **Risks and gaps:** The retrieved context does not include Amazon's latest 10-Q filing, so we cannot compare its figures. Additionally, there are no year-over-year growth rates provided for Apple.
+
+- **Client talking point:** ""Alphabet demonstrated the fastest revenue growth year-over-year among the three companies, highlighting its strong performance in the digital advertising and cloud sectors.""",sec_filings_10k.txt,0.9957277802453508,0.6054816816849872
+Baseline Prompt,2,"- **Direct answer:** The current sentiment around Amazon appears bullish due to recent upgrades from analysts, and the price data shows a gradual increase leading up to the earnings report.
+  
+- **Key evidence:**
+  - Amazon received price target increases from BofA to $298 and KeyBanc to $325 ahead of Q1 earnings [Source 1].
+  - The stock closed at $204.79 on February 18, 2026, and has shown an upward trend, closing at $208.76 on March 19, 2026 [Source 2][Source 3].
+  
+- **Risks and gaps:** The retrieved context does not include the latest stock price data after March 19, 2026, or any specific earnings expectations that could impact sentiment post-report.
+
+- **Client talking point:** Analyst upgrades suggest a positive outlook for Amazon, with expectations of strong AWS growth ahead of the upcoming earnings report.","global_news.csv, stock_price_details.csv",0.9065592275636458,0.8461016779312315
+Baseline Prompt,3,"- **Direct answer:** Tim Cook is stepping down as CEO of Apple in September, which may raise concerns, but analysts suggest this transition signals strength rather than uncertainty. The stock has seen slight declines after the announcement, but broader market trends remain positive.
+
+- **Key evidence:**
+  - Tim Cook will step down in September 2026, to be succeeded by John Ternus, Apple's top hardware engineer [Source 2].
+  - Apple stock traded slightly down after-hours following the announcement of Cook's departure [Source 4].
+  - US stocks rallied on April 20, 2026, amid the news of Cook's exit, indicating investor optimism [Source 5].
+
+- **Risks and gaps:** The retrieved context does not provide specific financial metrics or recent stock performance figures beyond the immediate reaction to the CEO change. There is no detailed analysis of Apple's current financial health or any potential risks associated with the leadership transition.
+
+- **Client talking point:** While Tim Cook's departure may raise questions, many analysts view this leadership change as a potential opportunity for Apple to innovate under new guidance.",global_news.csv,0.8934229245962596,0.6554581519946809
+Baseline Prompt,4,"- **Direct answer:** Bitcoin is currently trading around $76,000, showing strong buying interest, but there are concerns about a potential price drop to $52,000. The price has recently surged due to ETF inflows and geopolitical tensions.
+
+- **Key evidence:**
+  - Bitcoin is trading around **$76,000** as of April 21, 2026 [Source 1].
+  - On April 17, 2026, Bitcoin climbed above **$75,000**, trading between **$75,200** and **$75,800** [Source 2].
+  - There is a noted increase in buying interest, with a **15% surge in volume** over the past 24 hours [Source 5].
+  - The CBOE Volatility Index (VIX) dropped by over **45%** in under a month, indicating improving risk appetite [Source 4].
+
+- **Risks and gaps:** The context suggests a potential bearish outlook with predictions of a drop to **$52,000** [Source 1]. Additionally, while there is strong buying interest, mixed signals from ETF inflows and macroeconomic factors could lead to short-term weakness [Source 5]. There is no specific mention of the exact price trend over the last few months.
+
+- **Client talking point:** ""Bitcoin is currently holding strong near $76,000, driven by significant ETF inflows and geopolitical factors, but be aware of potential volatility ahead.""",global_news.csv,0.8936847838518547,0.7046175721015809
+Baseline Prompt,5,"- **Direct answer:** Google appears to be the most committed to AI development, emphasizing its AI-first strategy and significant investments in AI technologies. The context does not provide specific performance metrics for Amazon and Apple regarding their AI initiatives.
+
+- **Key evidence:**
+  - Google has been an ""AI-first company"" since 2016, focusing on advanced AI research and development [Source 1].
+  - Google is developing ""frontier generative AI models"" and integrating AI capabilities into its products and services [Source 3].
+  - Significant investments are being made in AI platform services and existing product enhancements [Source 4].
+  - Google’s AI initiatives are central to its future developments, with applications like Gemini and features integrated into Android [Source 5].
+
+- **Risks and gaps:** The retrieved context does not include specific performance data or recent statements from Amazon and Apple regarding their AI businesses, making it difficult to compare them directly with Google. Additionally, there are no financial figures or market performance indicators provided for any of the companies.
+
+- **Client talking point:** ""Google's commitment to an AI-first strategy and its ongoing investments in AI technologies position it as a leader in the space.""","global_news.csv, sec_filings_10k.txt",0.9110346556915072,0.5858744665655159
+GEPA Optimized Prompt,1,"- Direct answer: The latest 10-Q filings for Apple, Amazon, and Alphabet do not provide complete revenue and net income figures for comparison. However, based on available data, Alphabet appears to have the highest revenue growth year-over-year.
+
+- Key evidence:
+  - **Apple Inc.**: 
+    - Total revenue for the nine months ended June 28, 2025: $416,161 million [Source 3].
+    - Net income for the nine months ended June 28, 2025: Not provided in the context.
+  - **Alphabet Inc.**: 
+    - Total revenue for the year ended December 31, 2025: $402,836 million [Source 5].
+    - Net income for the year ended December 31, 2025: $132,170 million [Source 5].
+    - Revenue growth from 2024 to 2025: $350,018 million to $402,836 million (approximately 15% growth) [Source 5].
+  - **Amazon**: 
+    - Latest 10-Q filing not provided in the context.
+
+- Risks and gaps: The retrieved filings do not include Amazon's latest 10-Q, and Apple’s net income is not specified. Therefore, a complete year-over-year comparison cannot be made.
+
+- Client talking point: ""While we have strong revenue growth figures for Alphabet, we need to gather more information on Amazon and Apple's net income to fully assess their performance.""",sec_filings_10k.txt,0.8027280242467283,0.728187497257071
+GEPA Optimized Prompt,2,"- Direct answer: The current sentiment around Amazon appears bullish due to recent upgrades from BofA and KeyBanc, which forecast growth in AWS. The price data shows a gradual increase leading up to the earnings report, supporting this sentiment.
+
+- Key evidence:
+  - BofA raised its price target for Amazon (AMZN) to $298, and KeyBanc raised it to $325 ahead of Q1 earnings [Source 1].
+  - Recent closing prices: 
+    - February 18, 2026: $204.79 [Source 2]
+    - March 19, 2026: $208.76 [Source 3]
+    - March 13, 2026: $207.67 [Source 5]
+  - The stock has shown a gradual increase from $204.79 to $208.76 over the past month.
+
+- Risks and gaps: The retrieved context does not provide the latest closing price or performance data after March 19, 2026, which could affect the current sentiment assessment. Additionally, there is no information on broader market conditions or potential risks that could impact Amazon's performance.
+
+- Client talking point: ""Amazon's stock is gaining momentum with recent upgrades from major analysts, suggesting positive expectations ahead of their earnings report.""","global_news.csv, stock_price_details.csv",0.8950845024249459,0.8175961983969623
+GEPA Optimized Prompt,3,"- Direct answer: Tim Cook's upcoming departure as CEO may raise concerns, but it is interpreted by some as a sign of strength for Apple. The stock has seen slight declines following the announcement, but broader market trends remain positive.
+
+- Key evidence:
+  - Tim Cook will step down in September 2026, to be succeeded by John Ternus, Apple's top hardware engineer [Source 2].
+  - Apple stock traded slightly down after-hours following the announcement of Cook's departure [Source 4].
+  - US stocks rallied on April 20, 2026, amid the news of Cook's exit, indicating investor optimism [Source 5].
+
+- Risks and gaps: The retrieved context does not provide specific financial metrics or recent stock performance figures beyond the immediate reaction to the CEO change. There is no detailed analysis of Apple's current financial health or risks associated with the transition.
+
+- Client talking point: ""While Tim Cook's departure may raise questions, many analysts view this transition as a potential opportunity for Apple to innovate under new leadership.""",global_news.csv,0.8841351995045892,0.6102772060435605
+GEPA Optimized Prompt,4,"- Direct answer: Bitcoin is currently trading around $76,000, showing strong buying interest and ETF inflows, but there are concerns about a potential price drop to $52,000. 
+
+- Key evidence:
+  - Bitcoin is trading around $76,000 as of April 21, 2026, amid strong ETF inflows and declining exchange reserves [Source 1].
+  - On April 17, 2026, Bitcoin climbed above $75,000, trading between $75,200 and $75,800, driven by geopolitical tensions and renewed institutional interest [Source 2].
+  - There is a noted rebound in Bitcoin's price, with attention shifting towards the $79,000 resistance zone [Source 3].
+  - The CBOE Volatility Index (VIX) dropped over 45% in under a month, indicating improving risk appetite which could boost Bitcoin demand [Source 4].
+  - Bitcoin's trading volume surged by 15% in the past 24 hours, recorded at $38.09 billion [Source 5].
+
+- Risks and gaps:
+  - There is a bearish sentiment suggesting a potential crash to $52,000, indicating that the current rally may be a ""final bull trap"" [Source 1].
+  - The context does not provide specific historical price trends over the last few months, which could help assess the timing for buying.
+
+- Client talking point: ""Bitcoin is currently around $76,000 with strong buying interest, but there are mixed signals about its future price movement.""",global_news.csv,0.9054796757996607,0.6896582394806113
+GEPA Optimized Prompt,5,"- Direct answer: Google appears to be heavily invested in AI, positioning itself as a leader in the field, while the context does not provide specific performance metrics for Amazon and Apple regarding their AI initiatives.
+  
+- Key evidence:
+  - Google has been an ""AI-first company"" since 2016 and continues to centralize AI-related research and development [Source 1].
+  - Google is developing ""frontier generative AI models"" and integrating AI capabilities into its products and services [Source 3].
+  - Significant investments are being made in AI platform services and existing product enhancements [Source 4].
+  - Google's AI initiatives are described as ""moonshots"" that have become core to its business strategy [Source 5].
+
+- Risks and gaps: The retrieved context does not include specific performance data or recent developments for Amazon and Apple regarding their AI businesses. Additionally, there are no financial metrics or stock performance details provided for any of the companies.
+
+- Client talking point: ""Google's commitment to AI innovation positions it as a strong player in the market, but we should consider the competitive landscape and the latest developments from Amazon and Apple.""","global_news.csv, sec_filings_10k.txt",0.897667830511509,0.5654037111561617
+Config_1_Precision_Focused,1,"Direct answer: The retrieved context does not provide the latest 10-Q filings for Amazon and Alphabet, so a complete comparison of total revenue and net income cannot be made. However, Apple reported total net sales of $416,161 million and net income of $60,508 million for the fiscal year ended September 27, 2025.
+
+Key evidence:
+- Apple total net sales: $416,161 million for the fiscal year ended September 27, 2025 [Source 3].
+- Apple net income: $60,508 million for the fiscal year ended September 27, 2025 [Source 3].
+
+Risks and gaps: The retrieved filings do not include Amazon's and Alphabet's latest 10-Q filings, which are necessary to compare their total revenue and net income with Apple's.
+
+Client talking point: ""Apple's latest financial results show strong performance with total net sales of $416.2 billion and net income of $60.5 billion.""",sec_filings_10k.txt,0.8743200609137729,0.5235125414691597
+Config_1_Precision_Focused,2,"- Direct answer: The current sentiment around Amazon appears bullish due to recent upgrades from BofA and KeyBanc, which forecast growth in AWS. However, the price data shows a modest increase, indicating some caution in the market.
+
+- Key evidence:
+  - BofA raised its price target for Amazon (AMZN) to $298, and KeyBanc raised it to $325 ahead of Q1 earnings [Source 1].
+  - AWS growth is forecasted to accelerate to 28-30% from Q4's 24% [Source 1].
+  - On February 18, 2026, AMZN closed at $204.79 [Source 2].
+  - On March 19, 2026, AMZN closed at $208.76 [Source 3].
+
+- Risks and gaps: The retrieved context does not include the latest price data leading up to the earnings report or any specific sentiment analysis metrics. Additionally, there is no information on how the market has reacted to the upgrades since they were announced.
+
+- Client talking point: ""Recent upgrades from major analysts suggest a positive outlook for Amazon, particularly with anticipated growth in AWS.""","global_news.csv, stock_price_details.csv",0.8933627711252876,0.729243633811397
+Config_1_Precision_Focused,3,"- Direct answer: Tim Cook is stepping down as CEO of Apple in September, which may raise concerns among investors, but the company will be led by hardware engineer John Ternus. The stock's recent performance and financials are not detailed in the retrieved context.
+
+- Key evidence:
+  - Tim Cook will step down in September 2026, to be succeeded by John Ternus, Apple's top hardware engineer [Source 2].
+  - Apple is described as a ""$4 trillion iPhone maker"" [Source 2].
+
+- Risks and gaps: The retrieved context does not provide information on Apple's recent stock performance, financials, or any specific risks associated with the leadership change.
+
+- Client talking point: ""While Tim Cook's departure may raise questions, Apple is transitioning to a capable leader in John Ternus, and we should monitor how this impacts the company's direction.""",global_news.csv,0.882997895511038,0.5318350751545651
+Config_1_Precision_Focused,4,"- Direct answer: Bitcoin is currently trading around $76,000, having recently surged past $75,000, driven by strong ETF inflows and geopolitical tensions. However, there are concerns about a potential price correction to $52,000.
+
+- Key evidence:
+  - Bitcoin is trading around $76,000 as of April 21, 2026, amid strong ETF inflows and declining exchange reserves [Source 1].
+  - On April 17, 2026, Bitcoin climbed above $75,000, trading between $75,200 and $75,800, influenced by geopolitical instability and renewed institutional interest [Source 2].
+  - There is a focus on the $79,000 resistance zone, with renewed buying momentum observed [Source 3].
+
+- Risks and gaps: The context suggests a potential bearish outlook with predictions of a price drop to $52,000, indicating that the current rally may be unsustainable. Additionally, the latest price of $78,000 mentioned in the question is not confirmed in the retrieved context.
+
+- Client talking point: ""Bitcoin is currently experiencing strong momentum, but there are mixed signals about its sustainability, so it's important to consider the potential for volatility.""",global_news.csv,0.866628329255172,0.7754912536865447
+Config_1_Precision_Focused,5,"- **Direct answer:** Google appears to be a strong contender in the AI space, emphasizing its commitment to AI development and integration across its products. However, specific performance metrics for Amazon and Apple regarding AI are not provided in the retrieved context.
+
+- **Key evidence:**
+  - Google has been an ""AI-first company"" since 2016 and is focused on developing frontier generative AI models and integrating AI capabilities into its products and services [Source 1].
+  - The company acknowledges the competitive nature of AI technology and the significant investments required for development and operational costs [Source 3].
+
+- **Risks and gaps:** The retrieved context does not include specific performance data or recent statements from Amazon or Apple regarding their AI initiatives. Additionally, there are no financial metrics or stock performance details for any of the companies.
+
+- **Client talking point:** ""Google's strong focus on AI development positions it well in the market, but we should consider the competitive landscape and the latest updates from Amazon and Apple.""","global_news.csv, sec_filings_10k.txt",0.8695958325033452,0.5575698167233425
+Config_2_Balanced,1,"- Direct answer: The retrieved context does not provide the latest 10-Q filings for Amazon, so a complete comparison of total revenue and net income for Apple, Amazon, and Alphabet cannot be made. However, Apple reported total net sales of $416,161 million and net income of $100,623 million for the nine months ended June 28, 2025, while Alphabet reported revenues of $402,836 million and net income of $132,170 million for the year ended December 31, 2025. 
+
+- Key evidence:
+  - Apple Inc. (Q3 2025 Form 10-Q):
+    - Total net sales: $416,161 million [Source 3]
+    - Net income: $100,623 million [Source 3]
+  - Alphabet Inc. (Year Ended December 31, 2025):
+    - Revenues: $402,836 million [Source 5]
+    - Net income: $132,170 million [Source 5]
+
+- Risks and gaps: The latest 10-Q filing for Amazon is missing, which prevents a full comparison of total revenue and net income across all three companies. Additionally, year-over-year growth rates for these figures are not provided in the context.
+
+- Client talking point: ""While we have strong revenue and income figures for Apple and Alphabet, we need to wait for Amazon's latest results to complete our comparison.""",sec_filings_10k.txt,0.9383533685875465,0.6458306935665397
+Config_2_Balanced,2,"- Direct answer: The current sentiment around Amazon appears bullish due to recent upgrades from BofA and KeyBanc, and the price data shows a gradual increase leading up to earnings. 
+
+- Key evidence:
+  - BofA raised its price target for Amazon (AMZN) to $298, and KeyBanc raised it to $325 ahead of Q1 earnings, with expectations of AWS growth accelerating to 28-30% from Q4's 24% [Source 1].
+  - Recent closing prices: 
+    - February 18, 2026: $204.79 [Source 2]
+    - March 13, 2026: $207.67 [Source 5]
+    - March 19, 2026: $208.76 [Source 3]
+
+- Risks and gaps: The retrieved context does not include the latest price data following the upgrades or any potential market reactions post-earnings announcement on April 29, 2026.
+
+- Client talking point: ""Amazon's stock is gaining momentum with recent upgrades, suggesting positive sentiment ahead of their earnings report.""","global_news.csv, stock_price_details.csv",0.9260434852311616,0.8062819843528265
+Config_2_Balanced,3,"- **Direct answer**: Tim Cook's upcoming departure as CEO may raise concerns, but it is viewed by some as a signal of strength for Apple. The stock has shown slight declines after the announcement, but overall performance details are not provided in the context.
+
+- **Key evidence**:
+  - Tim Cook will step down in September 2026, to be succeeded by John Ternus, Apple's top hardware engineer [Source 2].
+  - Apple stock traded slightly down after-hours following the CEO announcement [Source 4].
+  - The stock market reacted positively overall, with US stocks rallying amid the news [Source 5].
+
+- **Risks and gaps**: The retrieved context does not provide specific stock price movements or financial metrics for Apple, nor does it detail any potential impacts on the company's financials or risks associated with the leadership change.
+
+- **Client talking point**: ""While Tim Cook's departure might raise some questions, many analysts see it as a strategic move that could strengthen Apple's future.""",global_news.csv,0.8220617243891881,0.6288279675787772
+Config_2_Balanced,4,"- **Direct answer:** Bitcoin is currently trading around $76,000, with recent price movements driven by strong ETF inflows and geopolitical tensions. However, there are concerns about a potential price correction.
+  
+- **Key evidence:**
+  - Bitcoin is trading around $76,000 as of April 21, 2026, amid strong ETF inflows and declining exchange reserves [Source 1].
+  - On April 17, 2026, Bitcoin climbed above $75,000, trading between $75,200 and $75,800, influenced by geopolitical tensions and institutional interest [Source 2].
+  - A recent article noted that Bitcoin is showing renewed strength and is approaching a resistance zone near $79,000 [Source 3].
+  - The CBOE Volatility Index (VIX) dropped over 45% in three weeks, indicating improving risk appetite, which could boost Bitcoin demand [Source 4].
+  - Bitcoin's trading volume surged by 15% in the past 24 hours, indicating strong buying interest [Source 5].
+
+- **Risks and gaps:** The context does not provide specific historical price trends over the last few months or detailed reasons for the current rally beyond ETF inflows and geopolitical factors. Additionally, there are warnings about a potential price correction to $52,000 [Source 1].
+
+- **Client talking point:** ""Bitcoin is currently around $76,000, showing strong buying interest, but be aware of potential volatility and market corrections.""",global_news.csv,0.8891854445604022,0.663407794749336
+Config_2_Balanced,5,"- **Direct answer:** Google appears to be the most committed to AI development, emphasizing its AI-first approach and significant investments in AI infrastructure and capabilities. However, specific performance metrics for Amazon and Apple regarding their AI initiatives are not provided in the retrieved context.
+
+- **Key evidence:**
+  - Google has been an ""AI-first company"" since 2016 and is centralizing AI-related R&D to support its businesses [Source 1].
+  - Google is developing ""frontier generative AI models"" and integrating AI into its products and services [Source 3].
+  - The company aims to build ""the most advanced, safe, and responsible AI"" with robust infrastructure and significant hardware improvements [Source 6].
+
+- **Risks and gaps:**
+  - The context does not provide specific performance data or AI strategies for Amazon and Apple, making it difficult to compare their AI initiatives directly.
+  - There are mentions of competitive pressures and the need for significant investment in AI, but no financial figures or forecasts are provided for any of the companies.
+
+- **Client talking point:** ""Google's strong commitment to AI development and its strategic investments position it as a leader in the space, but we should consider the competitive landscape and the performance of other players like Amazon and Apple.""","global_news.csv, sec_filings_10k.txt",0.8868826776238186,0.6229370709896879
+Config_3_Context_Heavy,1,"- Direct answer: The latest 10-Q filings show that Apple reported total net sales of $94,036 million and net income of $28,202 million for the three months ended June 28, 2025. Alphabet's total revenues were $402,836 million for the year ended December 31, 2025, with a net income of $132,170 million. The year-over-year growth rates are not directly provided, but Alphabet's revenue increased from $350,018 million in 2024 to $402,836 million in 2025, indicating significant growth.
+
+- Key evidence:
+  - **Apple**:
+    - Total net sales: $94,036 million for the three months ended June 28, 2025 [Source 8].
+    - Net income: $28,202 million for the three months ended June 28, 2025 [Source 8].
+  - **Alphabet**:
+    - Total revenues: $402,836 million for the year ended December 31, 2025 [Source 5].
+    - Net income: $132,170 million for the year ended December 31, 2025 [Source 5].
+    - Revenue growth from 2024 ($350,018 million) to 2025 ($402,836 million) [Source 5].
+
+- Risks and gaps: The retrieved context does not include Amazon's latest 10-Q or any year-over-year growth rates for Apple or Alphabet, making it difficult to definitively state which company grew fastest year-over-year.
+
+- Client talking point: ""Apple reported strong net sales and income in its latest quarter, while Alphabet continues to show robust annual growth in revenues and net income.""",sec_filings_10k.txt,0.9472796970901228,0.4675106730934811
+Config_3_Context_Heavy,2,"- Direct answer: The current sentiment around Amazon appears bullish due to recent upgrades from analysts, and the price data supports this positive outlook as it shows a gradual increase leading up to earnings. 
+- Key evidence:
+  - Amazon received price target increases from BofA to $298 and KeyBanc to $325 ahead of Q1 earnings, with forecasts of AWS growth accelerating to 28-30% from Q4's 24% [Source 1].
+  - The stock closed at $209.87 on March 18, 2026, up from a close of $204.79 on February 18, 2026 [Source 2, Source 9].
+  - The price has shown a consistent upward trend from $204.79 on February 18 to $209.87 on March 18, suggesting positive market sentiment [Source 2, Source 9].
+- Risks and gaps: There is no recent price data beyond March 19, 2026, and the actual earnings results on April 29 may significantly influence market sentiment and stock price.
+- Client talking point: ""Analysts are optimistic about Amazon's growth potential, which is reflected in recent price upgrades and the stock's upward momentum.""","global_news.csv, stock_price_details.csv",0.9,0.8875786991647946
+Config_3_Context_Heavy,3,"- **Direct answer**: Tim Cook's upcoming departure as CEO may raise concerns, but analysts suggest it signals strength for Apple. The stock has experienced fluctuations but remains a significant player in the market.
+
+- **Key evidence**:
+  - Tim Cook will step down in September 2026, to be succeeded by John Ternus, Apple's hardware engineer [Source 2].
+  - After the announcement of Cook's departure, Apple stock traded slightly down in after-hours trading [Source 4].
+  - Tim Cook's tenure saw Apple's market cap grow from $350 billion to $4 trillion [Source 7].
+  - Apple's stock price has shown significant growth over the years, with a notable increase from $100 in September 2019 to $430 in September 2024 [Source 8].
+
+- **Risks and gaps**: The context does not provide specific recent stock performance data or financial metrics that may indicate current financial health, such as revenue or profit margins. Additionally, the market's reaction to the CEO transition could be volatile in the short term.
+
+- **Client talking point**: ""While Tim Cook's departure may raise questions, many analysts believe it could lead to new opportunities for Apple under John Ternus's leadership.""","global_news.csv, sec_filings_10k.txt",0.9084767058834913,0.6815852823063537
+Config_3_Context_Heavy,4,"- Direct answer: Bitcoin recently crossed $78,000, reaching approximately $78,300, indicating a strong upward trend. However, there are concerns that this rally may be a temporary spike before a potential downturn.
+
+- Key evidence:
+  - Bitcoin traded around $76,000 on April 21, 2026, amid strong ETF inflows and declining exchange reserves [Source 1].
+  - On April 17, 2026, Bitcoin climbed above $75,000, trading between $75,200 and $75,800 due to geopolitical tensions and institutional interest [Source 2].
+  - Bitcoin touched $78,300 on April 22, 2026, before pulling back, showing a 2.5% increase over 24 hours [Source 7].
+  - A significant drop in the CBOE Volatility Index (VIX) by over 45% in three weeks suggests improving risk appetite, potentially boosting Bitcoin demand [Source 4].
+
+- Risks and gaps:
+  - There is sentiment that the current rally could be a ""bull trap"" leading to a crash to lower levels, such as $52,000 [Source 1].
+  - Analysts suggest that the recent price movements may resemble a bear market rally rather than a confirmed breakout [Source 9].
+  - The context does not provide specific details on the long-term sustainability of the rally or any potential regulatory impacts.
+
+- Client talking point: ""Bitcoin has recently surged past $78,000, driven by strong ETF inflows and geopolitical factors, but some analysts warn it could be a temporary spike before a possible correction.""",global_news.csv,0.9,0.8250934825441112
+Config_3_Context_Heavy,5,"- **Direct answer:** Google appears to be the most committed to AI development, with significant investments and a clear strategy to integrate AI across its products and services. The context does not provide specific performance metrics for Amazon and Apple regarding their AI initiatives.
+
+- **Key evidence:**
+  - Google has centralized AI-related research and development, focusing on advanced AI models and integrating AI into its core products and services [Source 1].
+  - Google has invested over $200 billion in research and development over the last five years, emphasizing AI as a platform shift that can drive positive change [Source 10].
+  - The company aims to build a robust AI-optimized infrastructure and has developed features like AI Overviews and enterprise AI solutions on its Google Cloud Platform [Source 9].
+
+- **Risks and gaps:**
+  - The retrieved context does not include specific performance data or AI strategies for Amazon and Apple, making it difficult to compare their AI initiatives directly.
+  - There are no recent financial results or stock performance data for any of the companies mentioned.
+  - Potential competitive threats from other companies developing similar or superior AI technologies are noted, but specifics are lacking [Source 3].
+
+- **Client talking point:** ""Google's extensive investment and strategic focus on AI integration across its services position it as a leader in the AI space.""","global_news.csv, sec_filings_10k.txt",0.8754914986867629,0.6031260272117909

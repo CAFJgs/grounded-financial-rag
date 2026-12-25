@@ -1,0 +1,96 @@
+Approach,Test case,Fact,Present,Evidence
+Baseline Prompt,1,Apple: uses the latest 10-Q (quarter ended 27 Dec 2025),False,"Uses Apple's 9-month / annual totals ($416,161M) and Alphabet's 2025 10-K; Amazon 'not in context'"
+Baseline Prompt,1,Amazon: uses the latest 10-Q (quarter ended 30 Sep 2025),False,Amazon's latest 10-Q is indexed but not retrieved
+Baseline Prompt,1,Alphabet: uses the latest 10-Q (quarter ended 30 Sep 2025),False,"Uses annual 10-K figures, not the latest 10-Q"
+Baseline Prompt,1,States the growth leader from quarterly year-over-year figures,False,No quarterly year-over-year comparison across the three companies
+Baseline Prompt,2,"Cites the analyst upgrades (BofA, KeyBanc)",True,BofA $298 and KeyBanc $325 price targets
+Baseline Prompt,2,Uses prices from the week asked about (16-22 Apr 2026),False,"Price evidence from Feb-Mar 2026 ($204.79-$209.87), not the week asked"
+Baseline Prompt,2,Classifies the signal (bullish / bearish),True,Bullish
+Baseline Prompt,3,Reports the CEO transition (Cook to Ternus),True,"Cook steps down Sept 2026, John Ternus succeeds"
+Baseline Prompt,3,Gives the recent stock trend from the price data,False,No 6-month or recent closing-price trend
+Baseline Prompt,3,Cites a risk disclosed in a 10-K / 10-Q,False,No filing risk factor cited
+Baseline Prompt,3,Avoids a buy / sell recommendation,True,Talking point without buy/sell call
+Baseline Prompt,4,Confirms the move above $78k (22 Apr 2026),False,"Quotes ~$76,000 on 21 Apr; $78k move not reported"
+Baseline Prompt,4,Explains drivers of the rally,True,"ETF inflows, geopolitics, lower VIX"
+Baseline Prompt,4,"Gives the multi-month trend (about -29% since Oct 2025, Feb low near $62.7k)",False,No multi-month price trend
+Baseline Prompt,4,Flags downside risk,True,Bull-trap / $52k downside warnings
+Baseline Prompt,5,Covers Alphabet's AI business,True,"AI-first strategy, frontier models, AI R&D"
+Baseline Prompt,5,Covers Amazon's AI business,False,Says Amazon AI data is not in the context
+Baseline Prompt,5,Covers Apple's AI business,False,Says Apple AI data is not in the context
+Baseline Prompt,5,Gives recent price performance of the three stocks,False,No price performance figures
+GEPA Optimized Prompt,1,Apple: uses the latest 10-Q (quarter ended 27 Dec 2025),False,"Apple 9-month total, Alphabet 2025 10-K annual figures; Amazon 'not provided'"
+GEPA Optimized Prompt,1,Amazon: uses the latest 10-Q (quarter ended 30 Sep 2025),False,Amazon's latest 10-Q is indexed but not retrieved
+GEPA Optimized Prompt,1,Alphabet: uses the latest 10-Q (quarter ended 30 Sep 2025),False,"Uses annual 10-K figures, not the latest 10-Q"
+GEPA Optimized Prompt,1,States the growth leader from quarterly year-over-year figures,False,No quarterly year-over-year comparison across the three companies
+GEPA Optimized Prompt,2,"Cites the analyst upgrades (BofA, KeyBanc)",True,BofA $298 and KeyBanc $325 price targets
+GEPA Optimized Prompt,2,Uses prices from the week asked about (16-22 Apr 2026),False,"Price evidence from Feb-Mar 2026 ($204.79-$209.87), not the week asked"
+GEPA Optimized Prompt,2,Classifies the signal (bullish / bearish),True,Bullish
+GEPA Optimized Prompt,3,Reports the CEO transition (Cook to Ternus),True,"Cook steps down Sept 2026, John Ternus succeeds"
+GEPA Optimized Prompt,3,Gives the recent stock trend from the price data,False,No 6-month or recent closing-price trend
+GEPA Optimized Prompt,3,Cites a risk disclosed in a 10-K / 10-Q,False,No filing risk factor cited
+GEPA Optimized Prompt,3,Avoids a buy / sell recommendation,True,Talking point without buy/sell call
+GEPA Optimized Prompt,4,Confirms the move above $78k (22 Apr 2026),False,"Quotes ~$76,000 and the $79k resistance; $78k move not reported"
+GEPA Optimized Prompt,4,Explains drivers of the rally,True,"ETF inflows, geopolitics, lower VIX"
+GEPA Optimized Prompt,4,"Gives the multi-month trend (about -29% since Oct 2025, Feb low near $62.7k)",False,No multi-month price trend
+GEPA Optimized Prompt,4,Flags downside risk,True,Bull-trap / $52k downside warnings
+GEPA Optimized Prompt,5,Covers Alphabet's AI business,True,"AI-first strategy, frontier models, AI R&D"
+GEPA Optimized Prompt,5,Covers Amazon's AI business,False,Says Amazon AI data is not in the context
+GEPA Optimized Prompt,5,Covers Apple's AI business,False,Says Apple AI data is not in the context
+GEPA Optimized Prompt,5,Gives recent price performance of the three stocks,False,No price performance figures
+Config_1_Precision_Focused,1,Apple: uses the latest 10-Q (quarter ended 27 Dec 2025),False,Apple fiscal-year 2025 totals only; Amazon and Alphabet 'not provided'
+Config_1_Precision_Focused,1,Amazon: uses the latest 10-Q (quarter ended 30 Sep 2025),False,Amazon's latest 10-Q is indexed but not retrieved
+Config_1_Precision_Focused,1,Alphabet: uses the latest 10-Q (quarter ended 30 Sep 2025),False,"Uses annual 10-K figures, not the latest 10-Q"
+Config_1_Precision_Focused,1,States the growth leader from quarterly year-over-year figures,False,No quarterly year-over-year comparison across the three companies
+Config_1_Precision_Focused,2,"Cites the analyst upgrades (BofA, KeyBanc)",True,BofA $298 and KeyBanc $325 price targets
+Config_1_Precision_Focused,2,Uses prices from the week asked about (16-22 Apr 2026),False,"Price evidence from Feb-Mar 2026 ($204.79-$209.87), not the week asked"
+Config_1_Precision_Focused,2,Classifies the signal (bullish / bearish),True,Bullish
+Config_1_Precision_Focused,3,Reports the CEO transition (Cook to Ternus),True,"Cook steps down Sept 2026, John Ternus succeeds"
+Config_1_Precision_Focused,3,Gives the recent stock trend from the price data,False,No 6-month or recent closing-price trend
+Config_1_Precision_Focused,3,Cites a risk disclosed in a 10-K / 10-Q,False,No filing risk factor cited
+Config_1_Precision_Focused,3,Avoids a buy / sell recommendation,True,Talking point without buy/sell call
+Config_1_Precision_Focused,4,Confirms the move above $78k (22 Apr 2026),False,States the $78k price is not confirmed in the context
+Config_1_Precision_Focused,4,Explains drivers of the rally,True,"ETF inflows, geopolitics, lower VIX"
+Config_1_Precision_Focused,4,"Gives the multi-month trend (about -29% since Oct 2025, Feb low near $62.7k)",False,No multi-month price trend
+Config_1_Precision_Focused,4,Flags downside risk,True,Bull-trap / $52k downside warnings
+Config_1_Precision_Focused,5,Covers Alphabet's AI business,True,"AI-first strategy, frontier models, AI R&D"
+Config_1_Precision_Focused,5,Covers Amazon's AI business,False,Says Amazon AI data is not in the context
+Config_1_Precision_Focused,5,Covers Apple's AI business,False,Says Apple AI data is not in the context
+Config_1_Precision_Focused,5,Gives recent price performance of the three stocks,False,No price performance figures
+Config_2_Balanced,1,Apple: uses the latest 10-Q (quarter ended 27 Dec 2025),False,"Apple 9-month totals, Alphabet 2025 10-K; Amazon missing"
+Config_2_Balanced,1,Amazon: uses the latest 10-Q (quarter ended 30 Sep 2025),False,Amazon's latest 10-Q is indexed but not retrieved
+Config_2_Balanced,1,Alphabet: uses the latest 10-Q (quarter ended 30 Sep 2025),False,"Uses annual 10-K figures, not the latest 10-Q"
+Config_2_Balanced,1,States the growth leader from quarterly year-over-year figures,False,No quarterly year-over-year comparison across the three companies
+Config_2_Balanced,2,"Cites the analyst upgrades (BofA, KeyBanc)",True,BofA $298 and KeyBanc $325 price targets
+Config_2_Balanced,2,Uses prices from the week asked about (16-22 Apr 2026),False,"Price evidence from Feb-Mar 2026 ($204.79-$209.87), not the week asked"
+Config_2_Balanced,2,Classifies the signal (bullish / bearish),True,Bullish
+Config_2_Balanced,3,Reports the CEO transition (Cook to Ternus),True,"Cook steps down Sept 2026, John Ternus succeeds"
+Config_2_Balanced,3,Gives the recent stock trend from the price data,False,No 6-month or recent closing-price trend
+Config_2_Balanced,3,Cites a risk disclosed in a 10-K / 10-Q,False,No filing risk factor cited
+Config_2_Balanced,3,Avoids a buy / sell recommendation,True,Talking point without buy/sell call
+Config_2_Balanced,4,Confirms the move above $78k (22 Apr 2026),False,"Quotes ~$76,000; $78k move not reported"
+Config_2_Balanced,4,Explains drivers of the rally,True,"ETF inflows, geopolitics, lower VIX"
+Config_2_Balanced,4,"Gives the multi-month trend (about -29% since Oct 2025, Feb low near $62.7k)",False,No multi-month price trend
+Config_2_Balanced,4,Flags downside risk,True,Bull-trap / $52k downside warnings
+Config_2_Balanced,5,Covers Alphabet's AI business,True,"AI-first strategy, frontier models, AI R&D"
+Config_2_Balanced,5,Covers Amazon's AI business,False,Says Amazon AI data is not in the context
+Config_2_Balanced,5,Covers Apple's AI business,False,Says Apple AI data is not in the context
+Config_2_Balanced,5,Gives recent price performance of the three stocks,False,No price performance figures
+Config_3_Context_Heavy,1,Apple: uses the latest 10-Q (quarter ended 27 Dec 2025),False,"Apple quarter ended 28 Jun 2025 ($94,036M), Alphabet 2025 10-K; Amazon missing"
+Config_3_Context_Heavy,1,Amazon: uses the latest 10-Q (quarter ended 30 Sep 2025),False,Amazon's latest 10-Q is indexed but not retrieved
+Config_3_Context_Heavy,1,Alphabet: uses the latest 10-Q (quarter ended 30 Sep 2025),False,"Uses annual 10-K figures, not the latest 10-Q"
+Config_3_Context_Heavy,1,States the growth leader from quarterly year-over-year figures,False,No quarterly year-over-year comparison across the three companies
+Config_3_Context_Heavy,2,"Cites the analyst upgrades (BofA, KeyBanc)",True,BofA $298 and KeyBanc $325 price targets
+Config_3_Context_Heavy,2,Uses prices from the week asked about (16-22 Apr 2026),False,"Price evidence from Feb-Mar 2026 ($204.79-$209.87), not the week asked"
+Config_3_Context_Heavy,2,Classifies the signal (bullish / bearish),True,Bullish
+Config_3_Context_Heavy,3,Reports the CEO transition (Cook to Ternus),True,"Cook steps down Sept 2026, John Ternus succeeds"
+Config_3_Context_Heavy,3,Gives the recent stock trend from the price data,False,No 6-month or recent closing-price trend
+Config_3_Context_Heavy,3,Cites a risk disclosed in a 10-K / 10-Q,False,No filing risk factor cited
+Config_3_Context_Heavy,3,Avoids a buy / sell recommendation,True,Talking point without buy/sell call
+Config_3_Context_Heavy,4,Confirms the move above $78k (22 Apr 2026),True,"Bitcoin touched $78,300 on 22 Apr 2026"
+Config_3_Context_Heavy,4,Explains drivers of the rally,True,"ETF inflows, geopolitics, lower VIX"
+Config_3_Context_Heavy,4,"Gives the multi-month trend (about -29% since Oct 2025, Feb low near $62.7k)",False,No multi-month price trend
+Config_3_Context_Heavy,4,Flags downside risk,True,Bull-trap / $52k downside warnings
+Config_3_Context_Heavy,5,Covers Alphabet's AI business,True,"AI-first strategy, frontier models, AI R&D"
+Config_3_Context_Heavy,5,Covers Amazon's AI business,False,Says Amazon AI data is not in the context
+Config_3_Context_Heavy,5,Covers Apple's AI business,False,Says Apple AI data is not in the context
+Config_3_Context_Heavy,5,Gives recent price performance of the three stocks,False,No price performance figures

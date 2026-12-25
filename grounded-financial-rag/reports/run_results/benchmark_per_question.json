@@ -1,0 +1,723 @@
+[
+ {
+  "approach": "Config_1_Precision_Focused",
+  "question": 1,
+  "metric": "Relevance",
+  "score": 0.34377148112244604
+ },
+ {
+  "approach": "Config_1_Precision_Focused",
+  "question": 1,
+  "metric": "Faithfulness",
+  "score": 0.7830229929611547
+ },
+ {
+  "approach": "Config_1_Precision_Focused",
+  "question": 1,
+  "metric": "Completeness",
+  "score": 0.639812807647092
+ },
+ {
+  "approach": "Config_1_Precision_Focused",
+  "question": 2,
+  "metric": "Relevance",
+  "score": 0.579656130391645
+ },
+ {
+  "approach": "Config_1_Precision_Focused",
+  "question": 2,
+  "metric": "Faithfulness",
+  "score": 0.7518735814508444
+ },
+ {
+  "approach": "Config_1_Precision_Focused",
+  "question": 2,
+  "metric": "Completeness",
+  "score": 0.6548735014706035
+ },
+ {
+  "approach": "Config_1_Precision_Focused",
+  "question": 3,
+  "metric": "Relevance",
+  "score": 0.8622459331201856
+ },
+ {
+  "approach": "Config_1_Precision_Focused",
+  "question": 3,
+  "metric": "Faithfulness",
+  "score": 1.0
+ },
+ {
+  "approach": "Config_1_Precision_Focused",
+  "question": 3,
+  "metric": "Completeness",
+  "score": 1.0
+ },
+ {
+  "approach": "Config_1_Precision_Focused",
+  "question": 4,
+  "metric": "Relevance",
+  "score": 0.5419266743509729
+ },
+ {
+  "approach": "Config_1_Precision_Focused",
+  "question": 4,
+  "metric": "Faithfulness",
+  "score": 0.9143084867040482
+ },
+ {
+  "approach": "Config_1_Precision_Focused",
+  "question": 4,
+  "metric": "Completeness",
+  "score": 0.7907075330167544
+ },
+ {
+  "approach": "Config_1_Precision_Focused",
+  "question": 5,
+  "metric": "Relevance",
+  "score": 0.8520173114619649
+ },
+ {
+  "approach": "Config_1_Precision_Focused",
+  "question": 5,
+  "metric": "Faithfulness",
+  "score": 0.8976107071106784
+ },
+ {
+  "approach": "Config_1_Precision_Focused",
+  "question": 5,
+  "metric": "Completeness",
+  "score": 0.8857962408261437
+ },
+ {
+  "approach": "Config_1_Precision_Focused",
+  "question": 6,
+  "metric": "Relevance",
+  "score": 0.6181824512701265
+ },
+ {
+  "approach": "Config_1_Precision_Focused",
+  "question": 6,
+  "metric": "Faithfulness",
+  "score": 0.8851952801968311
+ },
+ {
+  "approach": "Config_1_Precision_Focused",
+  "question": 6,
+  "metric": "Completeness",
+  "score": 0.776629364308596
+ },
+ {
+  "approach": "Config_1_Precision_Focused",
+  "question": 7,
+  "metric": "Relevance",
+  "score": 0.7845096425324721
+ },
+ {
+  "approach": "Config_1_Precision_Focused",
+  "question": 7,
+  "metric": "Faithfulness",
+  "score": 0.7217671323870763
+ },
+ {
+  "approach": "Config_1_Precision_Focused",
+  "question": 7,
+  "metric": "Completeness",
+  "score": 0.8596433146264626
+ },
+ {
+  "approach": "Config_1_Precision_Focused",
+  "question": 8,
+  "metric": "Relevance",
+  "score": 0.890748588278826
+ },
+ {
+  "approach": "Config_1_Precision_Focused",
+  "question": 8,
+  "metric": "Faithfulness",
+  "score": 0.9437823499114201
+ },
+ {
+  "approach": "Config_1_Precision_Focused",
+  "question": 8,
+  "metric": "Completeness",
+  "score": 0.8908617896932828
+ },
+ {
+  "approach": "Config_2_Balanced",
+  "question": 1,
+  "metric": "Relevance",
+  "score": 0.32389104627447224
+ },
+ {
+  "approach": "Config_2_Balanced",
+  "question": 1,
+  "metric": "Faithfulness",
+  "score": 0.8279470619171297
+ },
+ {
+  "approach": "Config_2_Balanced",
+  "question": 1,
+  "metric": "Completeness",
+  "score": 0.7244750677167128
+ },
+ {
+  "approach": "Config_2_Balanced",
+  "question": 2,
+  "metric": "Relevance",
+  "score": 0.7
+ },
+ {
+  "approach": "Config_2_Balanced",
+  "question": 2,
+  "metric": "Faithfulness",
+  "score": 0.8
+ },
+ {
+  "approach": "Config_2_Balanced",
+  "question": 2,
+  "metric": "Completeness",
+  "score": 0.6913434794298066
+ },
+ {
+  "approach": "Config_2_Balanced",
+  "question": 3,
+  "metric": "Relevance",
+  "score": 0.8963393394546886
+ },
+ {
+  "approach": "Config_2_Balanced",
+  "question": 3,
+  "metric": "Faithfulness",
+  "score": 1.0
+ },
+ {
+  "approach": "Config_2_Balanced",
+  "question": 3,
+  "metric": "Completeness",
+  "score": 1.0
+ },
+ {
+  "approach": "Config_2_Balanced",
+  "question": 4,
+  "metric": "Relevance",
+  "score": 0.4960634825853364
+ },
+ {
+  "approach": "Config_2_Balanced",
+  "question": 4,
+  "metric": "Faithfulness",
+  "score": 0.8858417916697723
+ },
+ {
+  "approach": "Config_2_Balanced",
+  "question": 4,
+  "metric": "Completeness",
+  "score": 0.7485313808347843
+ },
+ {
+  "approach": "Config_2_Balanced",
+  "question": 5,
+  "metric": "Relevance",
+  "score": 0.8493256136165419
+ },
+ {
+  "approach": "Config_2_Balanced",
+  "question": 5,
+  "metric": "Faithfulness",
+  "score": 0.8943870360379824
+ },
+ {
+  "approach": "Config_2_Balanced",
+  "question": 5,
+  "metric": "Completeness",
+  "score": 0.9006414825683411
+ },
+ {
+  "approach": "Config_2_Balanced",
+  "question": 6,
+  "metric": "Relevance",
+  "score": 0.6023527014506813
+ },
+ {
+  "approach": "Config_2_Balanced",
+  "question": 6,
+  "metric": "Faithfulness",
+  "score": 0.8782662478952938
+ },
+ {
+  "approach": "Config_2_Balanced",
+  "question": 6,
+  "metric": "Completeness",
+  "score": 0.7566018535196102
+ },
+ {
+  "approach": "Config_2_Balanced",
+  "question": 7,
+  "metric": "Relevance",
+  "score": 0.8321437930619673
+ },
+ {
+  "approach": "Config_2_Balanced",
+  "question": 7,
+  "metric": "Faithfulness",
+  "score": 0.9186873673653257
+ },
+ {
+  "approach": "Config_2_Balanced",
+  "question": 7,
+  "metric": "Completeness",
+  "score": 0.8996526384141219
+ },
+ {
+  "approach": "Config_2_Balanced",
+  "question": 8,
+  "metric": "Relevance",
+  "score": 0.8705785027837012
+ },
+ {
+  "approach": "Config_2_Balanced",
+  "question": 8,
+  "metric": "Faithfulness",
+  "score": 0.9435373578950159
+ },
+ {
+  "approach": "Config_2_Balanced",
+  "question": 8,
+  "metric": "Completeness",
+  "score": 0.8867035759802169
+ },
+ {
+  "approach": "Config_3_Context_Heavy",
+  "question": 1,
+  "metric": "Relevance",
+  "score": 0.32332217345016306
+ },
+ {
+  "approach": "Config_3_Context_Heavy",
+  "question": 1,
+  "metric": "Faithfulness",
+  "score": 0.9578922326776725
+ },
+ {
+  "approach": "Config_3_Context_Heavy",
+  "question": 1,
+  "metric": "Completeness",
+  "score": 0.733885780760726
+ },
+ {
+  "approach": "Config_3_Context_Heavy",
+  "question": 2,
+  "metric": "Relevance",
+  "score": 0.7676955848261527
+ },
+ {
+  "approach": "Config_3_Context_Heavy",
+  "question": 2,
+  "metric": "Faithfulness",
+  "score": 0.6801824914370147
+ },
+ {
+  "approach": "Config_3_Context_Heavy",
+  "question": 2,
+  "metric": "Completeness",
+  "score": 0.7369408219033944
+ },
+ {
+  "approach": "Config_3_Context_Heavy",
+  "question": 3,
+  "metric": "Relevance",
+  "score": 0.913955848847932
+ },
+ {
+  "approach": "Config_3_Context_Heavy",
+  "question": 3,
+  "metric": "Faithfulness",
+  "score": 1.0
+ },
+ {
+  "approach": "Config_3_Context_Heavy",
+  "question": 3,
+  "metric": "Completeness",
+  "score": 1.0
+ },
+ {
+  "approach": "Config_3_Context_Heavy",
+  "question": 4,
+  "metric": "Relevance",
+  "score": 0.45597954565098175
+ },
+ {
+  "approach": "Config_3_Context_Heavy",
+  "question": 4,
+  "metric": "Faithfulness",
+  "score": 0.9
+ },
+ {
+  "approach": "Config_3_Context_Heavy",
+  "question": 4,
+  "metric": "Completeness",
+  "score": 0.6673237440532304
+ },
+ {
+  "approach": "Config_3_Context_Heavy",
+  "question": 5,
+  "metric": "Relevance",
+  "score": 0.8936451798922406
+ },
+ {
+  "approach": "Config_3_Context_Heavy",
+  "question": 5,
+  "metric": "Faithfulness",
+  "score": 0.8985846332420702
+ },
+ {
+  "approach": "Config_3_Context_Heavy",
+  "question": 5,
+  "metric": "Completeness",
+  "score": 0.9111538378774631
+ },
+ {
+  "approach": "Config_3_Context_Heavy",
+  "question": 6,
+  "metric": "Relevance",
+  "score": 0.6190836763995915
+ },
+ {
+  "approach": "Config_3_Context_Heavy",
+  "question": 6,
+  "metric": "Faithfulness",
+  "score": 0.8752012573759798
+ },
+ {
+  "approach": "Config_3_Context_Heavy",
+  "question": 6,
+  "metric": "Completeness",
+  "score": 0.7151287181772381
+ },
+ {
+  "approach": "Config_3_Context_Heavy",
+  "question": 7,
+  "metric": "Relevance",
+  "score": 0.8072448453880142
+ },
+ {
+  "approach": "Config_3_Context_Heavy",
+  "question": 7,
+  "metric": "Faithfulness",
+  "score": 0.9233521118054153
+ },
+ {
+  "approach": "Config_3_Context_Heavy",
+  "question": 7,
+  "metric": "Completeness",
+  "score": 0.8973010068574183
+ },
+ {
+  "approach": "Config_3_Context_Heavy",
+  "question": 8,
+  "metric": "Relevance",
+  "score": 0.9101810570536009
+ },
+ {
+  "approach": "Config_3_Context_Heavy",
+  "question": 8,
+  "metric": "Faithfulness",
+  "score": 0.9831143047858315
+ },
+ {
+  "approach": "Config_3_Context_Heavy",
+  "question": 8,
+  "metric": "Completeness",
+  "score": 0.9
+ },
+ {
+  "approach": "Baseline Prompt",
+  "question": 1,
+  "metric": "Relevance",
+  "score": 0.3054861531614758
+ },
+ {
+  "approach": "Baseline Prompt",
+  "question": 1,
+  "metric": "Faithfulness",
+  "score": 0.8632749518512682
+ },
+ {
+  "approach": "Baseline Prompt",
+  "question": 1,
+  "metric": "Completeness",
+  "score": 0.7457658919796681
+ },
+ {
+  "approach": "Baseline Prompt",
+  "question": 2,
+  "metric": "Relevance",
+  "score": 0.7643199620358866
+ },
+ {
+  "approach": "Baseline Prompt",
+  "question": 2,
+  "metric": "Faithfulness",
+  "score": 0.8
+ },
+ {
+  "approach": "Baseline Prompt",
+  "question": 2,
+  "metric": "Completeness",
+  "score": 0.6557623531045972
+ },
+ {
+  "approach": "Baseline Prompt",
+  "question": 3,
+  "metric": "Relevance",
+  "score": 0.9023662123671417
+ },
+ {
+  "approach": "Baseline Prompt",
+  "question": 3,
+  "metric": "Faithfulness",
+  "score": 1.0
+ },
+ {
+  "approach": "Baseline Prompt",
+  "question": 3,
+  "metric": "Completeness",
+  "score": 1.0
+ },
+ {
+  "approach": "Baseline Prompt",
+  "question": 4,
+  "metric": "Faithfulness",
+  "score": 0.8923108984568436
+ },
+ {
+  "approach": "Baseline Prompt",
+  "question": 4,
+  "metric": "Completeness",
+  "score": 0.689600218018877
+ },
+ {
+  "approach": "Baseline Prompt",
+  "question": 5,
+  "metric": "Relevance",
+  "score": 0.8359626374898588
+ },
+ {
+  "approach": "Baseline Prompt",
+  "question": 5,
+  "metric": "Faithfulness",
+  "score": 0.9142140205659107
+ },
+ {
+  "approach": "Baseline Prompt",
+  "question": 5,
+  "metric": "Completeness",
+  "score": 0.8871292525415662
+ },
+ {
+  "approach": "Baseline Prompt",
+  "question": 6,
+  "metric": "Relevance",
+  "score": 0.5935708590308879
+ },
+ {
+  "approach": "Baseline Prompt",
+  "question": 6,
+  "metric": "Faithfulness",
+  "score": 0.7248399824398222
+ },
+ {
+  "approach": "Baseline Prompt",
+  "question": 6,
+  "metric": "Completeness",
+  "score": 0.7024830126169365
+ },
+ {
+  "approach": "Baseline Prompt",
+  "question": 7,
+  "metric": "Relevance",
+  "score": 0.8271726281127441
+ },
+ {
+  "approach": "Baseline Prompt",
+  "question": 7,
+  "metric": "Faithfulness",
+  "score": 0.9249701328401729
+ },
+ {
+  "approach": "Baseline Prompt",
+  "question": 7,
+  "metric": "Completeness",
+  "score": 0.9000600060610517
+ },
+ {
+  "approach": "Baseline Prompt",
+  "question": 8,
+  "metric": "Relevance",
+  "score": 0.8764854201519597
+ },
+ {
+  "approach": "Baseline Prompt",
+  "question": 8,
+  "metric": "Faithfulness",
+  "score": 0.9629774607404412
+ },
+ {
+  "approach": "Baseline Prompt",
+  "question": 8,
+  "metric": "Completeness",
+  "score": 0.8699254421058757
+ },
+ {
+  "approach": "GEPA Optimized Prompt",
+  "question": 1,
+  "metric": "Relevance",
+  "score": 0.3294692118868888
+ },
+ {
+  "approach": "GEPA Optimized Prompt",
+  "question": 1,
+  "metric": "Faithfulness",
+  "score": 0.7972282184646186
+ },
+ {
+  "approach": "GEPA Optimized Prompt",
+  "question": 1,
+  "metric": "Completeness",
+  "score": 0.6639150099680399
+ },
+ {
+  "approach": "GEPA Optimized Prompt",
+  "question": 2,
+  "metric": "Relevance",
+  "score": 0.5870395144419749
+ },
+ {
+  "approach": "GEPA Optimized Prompt",
+  "question": 2,
+  "metric": "Faithfulness",
+  "score": 0.8009558638875955
+ },
+ {
+  "approach": "GEPA Optimized Prompt",
+  "question": 2,
+  "metric": "Completeness",
+  "score": 0.6779529624433901
+ },
+ {
+  "approach": "GEPA Optimized Prompt",
+  "question": 3,
+  "metric": "Relevance",
+  "score": 0.9072868654597949
+ },
+ {
+  "approach": "GEPA Optimized Prompt",
+  "question": 3,
+  "metric": "Faithfulness",
+  "score": 1.0
+ },
+ {
+  "approach": "GEPA Optimized Prompt",
+  "question": 3,
+  "metric": "Completeness",
+  "score": 1.0000000000000002
+ },
+ {
+  "approach": "GEPA Optimized Prompt",
+  "question": 4,
+  "metric": "Relevance",
+  "score": 0.4295249061972891
+ },
+ {
+  "approach": "GEPA Optimized Prompt",
+  "question": 4,
+  "metric": "Faithfulness",
+  "score": 0.916125130104018
+ },
+ {
+  "approach": "GEPA Optimized Prompt",
+  "question": 4,
+  "metric": "Completeness",
+  "score": 0.7864972566061028
+ },
+ {
+  "approach": "GEPA Optimized Prompt",
+  "question": 5,
+  "metric": "Relevance",
+  "score": 0.8596433146264625
+ },
+ {
+  "approach": "GEPA Optimized Prompt",
+  "question": 5,
+  "metric": "Faithfulness",
+  "score": 0.846545789219209
+ },
+ {
+  "approach": "GEPA Optimized Prompt",
+  "question": 5,
+  "metric": "Completeness",
+  "score": 0.8825648362699502
+ },
+ {
+  "approach": "GEPA Optimized Prompt",
+  "question": 6,
+  "metric": "Relevance",
+  "score": 0.5943627412411144
+ },
+ {
+  "approach": "GEPA Optimized Prompt",
+  "question": 6,
+  "metric": "Faithfulness",
+  "score": 0.8366617222605527
+ },
+ {
+  "approach": "GEPA Optimized Prompt",
+  "question": 6,
+  "metric": "Completeness",
+  "score": 0.7588889130767832
+ },
+ {
+  "approach": "GEPA Optimized Prompt",
+  "question": 7,
+  "metric": "Relevance",
+  "score": 0.8230482382948667
+ },
+ {
+  "approach": "GEPA Optimized Prompt",
+  "question": 7,
+  "metric": "Faithfulness",
+  "score": 0.890610138676166
+ },
+ {
+  "approach": "GEPA Optimized Prompt",
+  "question": 7,
+  "metric": "Completeness",
+  "score": 0.8805632188981256
+ },
+ {
+  "approach": "GEPA Optimized Prompt",
+  "question": 8,
+  "metric": "Relevance",
+  "score": 0.8615087855516066
+ },
+ {
+  "approach": "GEPA Optimized Prompt",
+  "question": 8,
+  "metric": "Faithfulness",
+  "score": 0.9585101154203229
+ },
+ {
+  "approach": "GEPA Optimized Prompt",
+  "question": 8,
+  "metric": "Completeness",
+  "score": 0.8943163506978596
+ },
+ {
+  "approach": "Baseline Prompt",
+  "question": 4,
+  "metric": "Relevance",
+  "score": 0.4626,
+  "note": "recovered from reported mean"
+ }
+]
